@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<style>
+* {
+  box-sizing: border-box;
+}
+
+input[type=text], select, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  resize: vertical;
+}
+
+label {
+  padding: 12px 12px 12px 0;
+  display: inline-block;
+}
+
+input[type=submit] {
+  background-color: #04AA6D;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  float: right;
+}
+
+input[type=submit]:hover {
+  background-color: #45a049;
+}
+
+.container {
+  border-radius: 5px;
+  background-color: #f2f2f2;
+  padding: 20px;
+}
+
+.col-25 {
+  float: left;
+  width: 25%;
+  margin-top: 6px;
+}
+
+.col-75 {
+  float: left;
+  width: 75%;
+  margin-top: 6px;
+}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Responsive layout - when the screen is less than 600px wide, make the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 600px) {
+  .col-25, .col-75, input[type=submit] {
+    width: 100%;
+    margin-top: 0;
+  }
+}
+</style>
+
+<body>
+
+<h3>Using CSS to style an HTML Form</h3>
+
+<div>
+  <form id="plainForm" action="">
+			<fieldset>
+				<legend>
+					Name
+				</legend>
+				<label class="first" for="title1">
+					Title
+					<select id="title1" name="title1">
+						<option selected="selected">Mr.</option>
+						<option>Mrs.</option>
+						<option>Ms.</option>
+						<option>Dr.</option>
+						<option>Viscount</option>
+					</select>
+				</label>
+				<label for="firstName1">
+					First name
+					<input id="firstName1" name="firstName1" type="text" value="First name">
+				</label>
+				<label for="lastName1">
+					Last name
+					<input id="lastName1" name="lastName1" type="text" value="Last name">
+				</label>
+			</fieldset>
+			<fieldset>
+				<legend>
+					Address
+				</legend>
+				<label class="first" for="street1">
+					Street
+					<input id="street1" name="street1" type="text" value="Street">
+				</label>
+				<label for="city1">
+					City
+					<input id="city1" name="city1" type="text" value="City">
+				</label>
+				<label for="state1">
+					State
+					<input id="state1" name="state1" type="text" value="State">
+				</label>
+				<label for="postcode1">
+					Postcode
+					<input id="postcode1" name="postcode1" type="text" value="Postcode">
+				</label>
+				<label for="country1">
+					Country
+					<input id="country1" name="country1" type="text" value="Country">
+				</label>
+			</fieldset>
+			<fieldset>
+				<legend>
+					Payment details
+				</legend>
+				<fieldset class="radio">
+					<legend>
+						Credit card
+					</legend>
+					<label for="cardType1A">
+						<input id="cardType1A" name="card1" type="radio">
+						American Express
+					</label>
+					<label for="cardType1B">
+						<input id="cardType1B" name="card1" type="radio">
+						Mastercard
+					</label>
+					<label for="cardType1C">
+						<input id="cardType1C" name="card1" type="radio">
+						Visa
+					</label>
+					<label for="cardType1D">
+						<input id="cardType1D" name="card1" type="radio">
+						Blockbuster Card
+					</label>
+				</fieldset>
+				<label for="cardNum1">
+					Card number
+					<input id="cardNum1" name="cardNum1" type="text" value="Card number">
+				</label>
+				<label for="expiry1">
+					Expiry date
+					<input id="expiry1" name="city1" type="text" value="City">
+				</label>
+				<input class="submit" type="submit" value="Submit my details">
+			</fieldset>
+		</form>
+</div>
+
+</body>
+</html>
+
+
