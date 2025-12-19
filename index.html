@@ -7,20 +7,77 @@
     <script type="text/javascript" src="loadloc.js" defer></script>
 </head>
 <body>
+<form action="#" method="post">
+  <fieldset>
+    <legend>Personal Information</legend>
 
-<header>Using CSS to style an HTML Form</header>
-<article>
-<div>
-  <form id="myform" action="">
-    <!-- TODO TODO TODO -->
+    <label for="title">Title:</label>
+        <select id="title" name="title">
+            <option value="mr">Mr.</option>
+            <option value="mrs">Mrs.</option>
+            <option value="ms">Ms.</option>
+        </select>
+    
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" placeholder="Your first name here" required>
 
-    <!-- List of Countries -->
+    <label for="lastname">Last Name:</label>
+    <input type="text" id="lastname" name="lastname" placeholder="Your last name here" required> 
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="youremail@server.com" required>
+  </fieldset>
+
+  <fieldset>
+    <legend>Address</legend>
+    <label for="address">Street</label>
+    <input type="text" id="address" name="address" placeholder="Street, number, apartment" required>
+
+    <label for="city">City</label>
+    <input type="text" id="city" name="city" placeholder="City" required>
+
+    <label for="stateRegion">State/Region</label>
+    <input type="text" name="stateRegion" id="stateRegion" placeholder="State" required>
+
+    <label for="postalcode">Postal code</label>
+    <input type="" name="postalcode" id="postalcode" placeholder="1234-567" pattern="\d{4}-\d{3}" title="O formato deve ser DDDD-DDD (ex: 1234-567)" required>
+
+    <label for="loc">Country</label>
     <select id="loc" name="country1">
     </select>
+  </fieldset>
 
-  </form>
-</div>
-</article>
-<footer>pedromoreira 2024</footer>
+  <fieldset>
+    <legend>Payment Details</legend>
+    <fieldset>
+      <legend>Credit Card</legend>
+      <input type="radio" id="visa" name="card type" value="visa" required>
+      <label for="visa">Visa</label>
+
+      <input type="radio" id="mastercard" name="card type" value="mastercard">
+      <label for="mastercard">MasterCard</label>
+
+      <input type="radio" id="sas" name="card type" value="sas">
+      <label for="sas">SAS Card</label>
+
+    </fieldset>
+
+    <label for="cardnumber">Card Number</label>
+    <input type="text" id="cardnumber" name="cardnumber" placeholder="Card number" pattern="\d{13,19}" title="O número deve ter entre 13 e 19 dígitos" required>
+
+    <label for="expirydate">Expiry Date</label>
+    <input type="text" id="expiry" name="expiry" placeholder="MM/YY" pattern="(0[1-9]|1[0-2])\/[0-9]{2}" title="Formato em MM/YY (ex: 12/25)" required>
+
+    <label for="cvv">CVV</label>
+    <input type="text" id="cvv" name="cvv" placeholder="CVV" pattern="\d{3}" title="O CVV deve ter 3 dígitos" required>
+
+    <fieldset>
+      <legend>Terms and conditions</legend>
+      <input type="checkbox" id="terms" name="terms" required>
+      <label for="terms">I agree to the terms and conditions</label>
+      <button type="submit">Submit my details</button>
+    </fieldset>
+  </fieldset>
+</form>
 </body>
 </html>
